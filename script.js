@@ -88,7 +88,7 @@ const blogs = [
 const projects = [
   {
     title: "AI Agent for SLA & Support Performance Analytics",
-    description: "Built an end-to-end AI-powered IT support analytics platform that transforms ticket data into actionable operational insights. The solution combines Python-based data preparation, a five-page Power BI dashboard, external data enrichment, and an AI assistant for analysing ticket trends, SLA performance, recurring issues, team workload, and resolution efficiency through natural-language queries.",
+    description: "Built an AI-powered IT support analytics platform combining Power BI dashboards, Python data processing, and an AI agent to analyse ticket trends, SLA performance, recurring issues, and support efficiency through natural-language queries.",
     image: "assets/projects/project-7.png",
     url: "https://github.com/Omi-joshi007/techsolve-it-support-intelligence-hub",
     category: "ai",
